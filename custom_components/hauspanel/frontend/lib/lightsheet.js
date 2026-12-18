@@ -14,7 +14,7 @@
 export const KEEP_DARK = ["player", "camera"];
 
 /** Rules that draw on pictures or graphics keep their colours: their first class starts like one of these. */
-const PICTURE = /^\.(hp-(cam|vis-|player-art|rc-|browse-thumb|wx-|pool|sol-|app-(glass|bubble|tumble)|pr-(media|badge)|ov-sun|photo|saver|nv|camfull|wfx|bg-|roomcard|ph-room|dots|dot\b|cat\b|cat-|sumcard|onpill|root))|\.has-art\b/;
+const PICTURE = /^\.(hp-(li-|cam|vis-|player-art|rc-|browse-thumb|wx-|pool|sol-|app-(glass|bubble|tumble)|pr-(media|badge)|ov-sun|photo|saver|nv|camfull|wfx|bg-|roomcard|ph-room|dots|dot\b|cat\b|cat-|sumcard|onpill|root))|\.has-art\b/;
 
 const INK = "43,33,37";
 const round = (x) => Math.round(x * 1000) / 1000;
